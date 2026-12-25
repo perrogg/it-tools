@@ -4,7 +4,7 @@ name: Build IT-Tools
 on:
   push:
     branches:
-      - main
+      - chore/all-my-stuffs
   workflow_dispatch:
 
 permissions:
